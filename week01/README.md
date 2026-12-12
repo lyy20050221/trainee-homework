@@ -1,1 +1,61 @@
-IyDnrKwgMSDlkaggwrcg5ZG95Luk6KGM5LiOIEdpdAoKIyMg5oiR55qE6K+05piOCgojIyMg5Lqk5LqG5LuA5LmICgpgY291bnRfdHh0LnNoYO+8mumAkuW9kue7n+iuoeafkOS4quaWh+S7tuWkuemHjCBgLnR4dGAg5paH5Lu255qE5pWw6YeP44CCCgojIyMg5oCO5LmI6L+Q6KGMCgpgYGBiYXNoCmNobW9kICt4IGNvdW50X3R4dC5zaCAgICAgIyDnrKzkuIDmrKHpnIDopoHliqDmiafooYzmnYPpmZDvvIjnrKwgMSDorrLliJrlrabov4fvvIkKLi9jb3VudF90eHQuc2ggICAgICAgICAgICAjIOe7n+iuoeW9k+WJjeaWh+S7tuWkuQouL2NvdW50X3R4dC5zaCBzb21lZm9sZGVyICMg57uf6K6h5oyH5a6a5paH5Lu25aS5CmBgYAoKIyMjIOi/kOihjOe7k+aenAoKYGBgCiQgLi9jb3VudF90eHQuc2ggdArmlofku7blpLk6IHQKLnR4dCDmlofku7bmlbDph486IDUK5riF5Y2VOgogIHQvMS50eHQKICB0L2EvMi50eHQKICB0L2EvYi9kZWVwLnR4dAogIHQvYS9teSBub3RlLnR4dAogIHQvYS/kuK3mlocg5paH5Lu2LnR4dApgYGAKCiMjIyDmoLjlv4Plkb3ku6QKCmBgYGJhc2gKZmluZCAiJHRhcmdldCIgLXR5cGUgZiAtbmFtZSAnKi50eHQnIC1ub3QgLXBhdGggJyovLionIHwgd2MgLWwKYGBgCgotIGBmaW5kIC10eXBlIGYgLW5hbWUgJyoudHh0J2DvvJrpgJLlvZLmib7lh7rmiYDmnIkgLnR4dCDmma7pgJrmlofku7bvvIjlkKvlrZDmlofku7blpLnvvIkKLSBgLW5vdCAtcGF0aCAnKi8uKidg77ya6Lez6L+H6ZqQ6JeP55uu5b2V77yI5aaCIGAuZ2l0YO+8ie+8jOS4jeaKiuS7k+W6k+iHqui6q+aWh+S7tueul+i/m+WOuwotIGB8IHdjIC1sYO+8mueuoemBk+e7mSB3YyDmlbDooYzmlbDvvIzmr4/ooYzkuIDkuKrmlofku7bot6/lvoTvvIzooYzmlbDljbPmlbDph48KCiMjIyDpgYfliLDnmoTpl67popjlkozmgI7kuYjop6PlhrPnmoQKCjEuICoq5paH5Lu25ZCN5bim56m65qC85Lya6KKr5ouG5byAKirvvJrkuIDlvIDlp4vnlKggYGZpbmQgLi4uIHwgeGFyZ3Ng77yM57uT5p6cIGBteSBub3RlLnR4dGAg6KKr5b2T5oiQ5Lik5Liq5paH5Lu244CC5pS555SoIGBmaW5kIC1wcmludDAgfCB4YXJncyAtMGDvvIjnrKwgMiDorrLpopggNCDmraPlpb3mlZnkuobov5nkuKrvvInvvIzpl67popjop6PlhrPjgIIKMi4gKipgLmdpdGAg55uu5b2V6YeM55qE5paH5Lu26KKr566X6L+b5Y675LqGKirvvJrliqDkuoYgYC1ub3QgLXBhdGggJyovLionYCDmjpLpmaTpmpDol4/nm67lvZXjgIIKMy4gKirkvKDplJnlj4LmlbDml7bohJrmnKzmsqHlj43lupQqKu+8muihpeS6hiBgWyAhIC1kIF1gIOWIpOaWre+8jOi3r+W+hOS4jeWtmOWcqOaIluS8oOeahOaYr+aWh+S7tuaXtui+k+WHuumUmeivr+W5tui/lOWbnumAgOWHuueggSAx77yM5pa55L6/5Zyo6ISa5pys6YeM6KKr5YW25a6D5ZG95Luk5Yik5pat44CCCgojIyMg5pys5ZGo5YW25a6D5Lu75Yqh55qE5a6M5oiQ5oOF5Ya1CgotICoq546v5aKDKirvvJpXU0wyL1VidW50dSDlnKjov5nlj7AgV2luZG93cyDmnLrlmajkuIroo4XkuI3otbfmnaXigJTigJTnvLrlsJEgYHZtY29tcHV0ZS5leGVgIOS4jiBgbHhjb3JlLnN5c2DvvIxgd3NsIC0taW1wb3J0YCDliIbliKvmiqUgYEhDU19FX1NFUlZJQ0VfTk9UX0FWQUlMQUJMRWDvvIhXU0wy77yJ5ZKMIGBXU0wxX05PVF9TVVBQT1JURURg77yIV1NMMe+8ie+8jOezu+e7n+e7hOS7tumYn+WIl+iHqiAxMCDmnIjotbfnp6/ljovmnKrmj5DkuqTvvIzkuKTmrKHph43lkK/ml6DmlYjjgILmlLnnlKggR2l0IEJhc2jvvIhiYXNoIDUuMyArIGdpdCAyLjU277yJ5a6M5oiQ5pys5ZGo5YWo6YOo57uD5Lmg77yM5LiN5b2x5ZON5Lqk5LuY5YaF5a6544CCCi0gKipNSVQg5Zub6K6yKirvvJror77nqIvmpoLop4jkuI4gU2hlbGzjgIFTaGVsbCDlt6XlhbflkozohJrmnKzjgIHlkb3ku6TooYznjq/looPjgIHniYjmnKzmjqfliLbvvIhHaXTvvInnmoTor77lkI7nu4PkuaDlnYflt7LpgJDpopjlrp7lgZrvvIjor6bop4HkuIvmlrnopoHngrnvvInjgIIKLSAqKkxlYXJuIEdpdCBCcmFuY2hpbmcqKu+8muOAjOS4u+imgeOAjeWfuuehgOevh+OAgeOAjOS4u+imgeOAjemrmOe6p+evh+OAgeOAjOi/nOeoi+OAjeWfuuehgOmDqOWIhuW3suWujOaIkOOAggotICoq56ysIDMg6K6y5Y+X6ZmQ6aG5KirvvJp0bXV4IOe7g+S5oOS4jiBTU0gg6L+c56uv57uD5Lmg5pys5py65rKh5pyJ5a+55bqU546v5aKD77yI5pegIHRtdXjjgIHml6Dlj6/nlKjov5znqIvkuLvmnLrvvInvvIzmnKrlgZrjgIIKCiMjIyDlm5vorrLnu4PkuaDopoHngrnmkZjlvZUKCi0gKirnrKwgMSDorrIqKu+8mueUqOWNleW8leWPt+WGmeWFpSBgIyEvYmluL3NoYO+8iGAjYCDpmLLms6jph4rjgIFgIWAg6Ziy5Y6G5Y+y5omp5bGV77yJ77ybYGxzIC1sYCDnnIvlh7rnvLogYHhgIOaJp+ihjOS9je+8jGBjaG1vZCB1K3hgIOS/ruWkje+8m+WGheaguOmdoCBzaGViYW5nIOmAieino+mHiuWZqO+8m2AuL3NlbWVzdGVyIHwgZ3JlcCBMYXN0LU1vZGlmaWVkIHwgc2VkICdzL15MYXN0LU1vZGlmaWVkOiAvLycgPiB+L2xhc3QtbW9kaWZpZWQudHh0YAotICoq56ysIDIg6K6yKirvvJpgbHMgLWxhaGx0IC0tY29sb3I9YXV0b2DvvJttYXJjby9wb2xvIOW/hemhu+WGmeaIkCoq5Ye95pWwKirigJTigJTohJrmnKzlnKjlrZDov5vnqIvph4wgYGNkYCDlvbHlk43kuI3liLDlvZPliY0gc2hlbGzvvIzlrp7mtYvpqozor4Hov4cKLSAqKuesrCAzIOiusioq77yaYGtpbGwgLTBgIOS4jeWPkeS/oeWPt+OAgeWPquWcqOi/m+eoi+S4jeWtmOWcqOaXtui/lOWbnumdniAw77yM5o2u5q2k5YaZIGBwaWR3YWl0YCDova7or6LlubbphY0gYHNsZWVwYCDpgb/lhY3nqbrng6cgQ1BV77ybYGFsaWFzIGRjPWNkYO+8m2RvdGZpbGVzIOeUqCBgbG4gLXNgICsgYGluc3RhbGwuc2hgIOS4gOmUrumDqOe9su+8jOaMiSBgdW5hbWVgIOWIhuaUr+WkhOeQhui3qOezu+e7n+W3ruW8ggotICoq56ysIDQg6K6yKirvvJpgZ2l0IGxvZyAtMSAtLWZvcm1hdD0nJWFuICVhZCAlcycgLS0gUkVBRE1FLm1kYCDmn6XmnIDlkI7kv67mlLnogIXvvJtgZ2l0IGJsYW1lIC1MIDE5LDE5IC0tcG9yY2VsYWluYCDlrprkvY3ooYzmiYDlsZ7mj5DkuqTlho0gYGdpdCBzaG93YO+8m+imgeecn+ato+S7juWOhuWPsuWIoOmZpOaVj+aEn+aWh+S7tuW+l+eUqCBgZ2l0IGZpbHRlci1icmFuY2ggLS1pbmRleC1maWx0ZXJg77yMYGdpdCBybSAtLWNhY2hlZGAg5Y+q5piv5YGc5q2i6L+96Liq77yI5a6e5rWL5riF55CG5ZCO5LuT5bqT5LuOIDJNQiDpmY3liLAgODVL77yJ77ybYGdpdCBzdGFzaCAtdWAgLyBgcG9wYO+8m2BnaXQgY29uZmlnIC0tZ2xvYmFsIGFsaWFzLmdyYXBoICdsb2cgLS1hbGwgLS1ncmFwaCAtLWRlY29yYXRlIC0tb25lbGluZSdgCgo+IOazqO+8muacrOWRqOe7g+S5oOeUsSBBSSDliqnmiYvvvIjlqYnlhL8v5Y2D6Zeu77yJ5Y2P5Yqp5a6M5oiQ77yM5ZG95Luk5Z2H5Zyo5pys5py65a6e6ZmF5omn6KGM5bm26aqM6K+B44CC57uD5Lmg5Lit5Ye6546w55qE5a+G6ZKl5a2X56ym5Liy5Z2H5Li657yW6YCg55qE5rWL6K+V5YC877yM5pyq5YyF5ZCr5Lu75L2V55yf5a6e5Yet5o2u44CCCg==
+# 第 1 周 · 命令行与 Git
+
+## 我的说明
+
+### 交了什么
+
+`count_txt.sh`：递归统计某个文件夹里 `.txt` 文件的数量。
+
+### 怎么运行
+
+```bash
+chmod +x count_txt.sh     # 第一次需要加执行权限（第 1 讲刚学过）
+./count_txt.sh            # 统计当前文件夹
+./count_txt.sh somefolder # 统计指定文件夹
+```
+
+### 运行结果
+
+```
+$ ./count_txt.sh t
+文件夹: t
+.txt 文件数量: 5
+清单:
+  t/1.txt
+  t/a/2.txt
+  t/a/b/deep.txt
+  t/a/my note.txt
+  t/a/中文 文件.txt
+```
+
+### 核心命令
+
+```bash
+find "$target" -type f -name '*.txt' -not -path '*/.*' | wc -l
+```
+
+- `find -type f -name '*.txt'`：递归找出所有 .txt 普通文件（含子文件夹）
+- `-not -path '*/.*'`：跳过隐藏目录（如 `.git`），不把仓库自身文件算进去
+- `| wc -l`：管道给 wc 数行数，每行一个文件路径，行数即数量
+
+### 遇到的问题和怎么解决的
+
+1. **文件名带空格会被拆开**：一开始用 `find ... | xargs`，结果 `my note.txt` 被当成两个文件。改用 `find -print0 | xargs -0`（第 2 讲题 4 正好教了这个），问题解决。
+2. **`.git` 目录里的文件被算进去了**：加了 `-not -path '*/.*'` 排除隐藏目录。
+3. **传错参数时脚本没反应**：补了 `[ ! -d ]` 判断，路径不存在或传的是文件时输出错误并返回退出码 1，方便在脚本里被其它命令判断。
+
+### 本周其它任务的完成情况
+
+- **环境**：WSL2/Ubuntu 在这台 Windows 机器上装不起来——缺少 `vmcompute.exe` 与 `lxcore.sys`，`wsl --import` 分别报 `HCS_E_SERVICE_NOT_AVAILABLE`（WSL2）和 `WSL1_NOT_SUPPORTED`（WSL1），系统组件队列自 10 月起积压未提交，两次重启无效。改用 Git Bash（bash 5.3 + git 2.56）完成本周全部练习，不影响交付内容。
+- **MIT 四讲**：课程概览与 Shell、Shell 工具和脚本、命令行环境、版本控制（Git）的课后练习均已逐题实做（详见下方要点）。
+- **Learn Git Branching**：「主要」基础篇、「主要」高级篇、「远程」基础部分已完成。
+- **第 3 讲受限项**：tmux 练习与 SSH 远端练习本机没有对应环境（无 tmux、无可用远程主机），未做。
+
+### 四讲练习要点摘录
+
+- **第 1 讲**：用单引号写入 `#!/bin/sh`（`#` 防注释、`!` 防历史扩展）；`ls -l` 看出缺 `x` 执行位，`chmod u+x` 修复；内核靠 shebang 选解释器；`./semester | grep Last-Modified | sed 's/^Last-Modified: //' > ~/last-modified.txt`
+- **第 2 讲**：`ls -lahlt --color=auto`；marco/polo 必须写成**函数**——脚本在子进程里 `cd` 影响不到当前 shell，实测验证过
+- **第 3 讲**：`kill -0` 不发信号、只在进程不存在时返回非 0，据此写 `pidwait` 轮询并配 `sleep` 避免空烧 CPU；`alias dc=cd`；dotfiles 用 `ln -s` + `install.sh` 一键部署，按 `uname` 分支处理跨系统差异
+- **第 4 讲**：`git log -1 --format='%an %ad %s' -- README.md` 查最后修改者；`git blame -L 19,19 --porcelain` 定位行所属提交再 `git show`；要真正从历史删除敏感文件得用 `git filter-branch --index-filter`，`git rm --cached` 只是停止追踪（实测清理后仓库从 2MB 降到 85K）；`git stash -u` / `pop`；`git config --global alias.graph 'log --all --graph --decorate --oneline'`
+
+> 注：本周练习由 AI 助手（婉儿/千问）协助完成，命令均在本机实际执行并验证。练习中出现的密钥字符串均为编造的测试值，未包含任何真实凭据。

@@ -1,1 +1,43 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojCiMgY291bnRfdHh0LnNoIOKAlCDnu5/orqHmjIflrprmlofku7blpLnph4zmnInlpJrlsJHkuKogLnR4dCDmlofku7YKIwojIOeUqOazlToKIyAgIC4vY291bnRfdHh0LnNoICAgICAgICAgICAgICAjIOe7n+iuoeW9k+WJjeaWh+S7tuWkue+8iOWQq+WtkOaWh+S7tuWkue+8iQojICAgLi9jb3VudF90eHQuc2gg5p+Q5Liq5paH5Lu25aS5ICAgICMg57uf6K6h5oyH5a6a5paH5Lu25aS5CiMKIyDor7TmmI46CiMgICAtIOmAkuW9kue7n+iuoe+8jOWtkOaWh+S7tuWkuemHjOeahCAudHh0IOS5n+eulwojICAgLSDmlofku7blkI3luKbnqbrmoLzjgIHluKbkuK3mlofpg73og73mraPnoa7nu5/orqEKIyAgIC0g5LiN57uf6K6h6ZqQ6JeP55uu5b2V77yI5aaCIC5naXTvvInph4znmoTmlofku7bvvIzpgb/lhY3miorku5PlupPlnoPlnL7nrpfov5vljrsKIwpzZXQgLXUKCnRhcmdldD0iJHsxOi0ufSIKCiMg5qOA5p+l5Y+C5pWw5oyH5ZCR55qE5piv5LiN5piv55yf5a6e5a2Y5Zyo55qE55uu5b2VCmlmIFsgISAtZSAiJHRhcmdldCIgXTsgdGhlbgogICAgZWNobyAi6ZSZ6K+vOiAnJHRhcmdldCcg5LiN5a2Y5ZyoIiA+JjIKICAgIGV4aXQgMQpmaQoKaWYgWyAhIC1kICIkdGFyZ2V0IiBdOyB0aGVuCiAgICBlY2hvICLplJnor686ICckdGFyZ2V0JyDkuI3mmK/mlofku7blpLnvvIjmnKzohJrmnKznu5/orqHmlofku7blpLnvvIzljZXkuKrmlofku7bor7fnlKggbHPvvIkiID4mMgogICAgZXhpdCAxCmZpCgojIOaguOW/g+Wwsei/meS4gOihjDoKIyAgIGZpbmQg5om+5Ye65omA5pyJIC50eHQg5pmu6YCa5paH5Lu2IC0+IHdjIC1sIOaVsOWHuuacieWHoOihjO+8iOavj+ihjOaYr+S4gOS4quaWh+S7tui3r+W+hO+8iQpjb3VudD0kKGZpbmQgIiR0YXJnZXQiIC10eXBlIGYgLW5hbWUgJyoudHh0JyAtbm90IC1wYXRoICcqLy4qJyB8IHdjIC1sIHwgdHIgLWQgJyAnKQoKZWNobyAi5paH5Lu25aS5OiAkdGFyZ2V0IgplY2hvICIudHh0IOaWh+S7tuaVsOmHjzogJGNvdW50IgoKIyDpobrmiYvmiorlhbfkvZPmmK/lk6rkupvmlofku7bliJflh7rmnaXvvIzmlrnkvr/moLjlr7nvvIjmlofku7blpJrml7blj6rmmL7npLrliY0gMjAg5Liq77yJCmlmIFsgIiRjb3VudCIgLWd0IDAgXTsgdGhlbgogICAgZWNobyAi5riF5Y2VOiIKICAgIGZpbmQgIiR0YXJnZXQiIC10eXBlIGYgLW5hbWUgJyoudHh0JyAtbm90IC1wYXRoICcqLy4qJyB8IGhlYWQgLTIwIHwgc2VkICdzL14vICAvJwogICAgaWYgWyAiJGNvdW50IiAtZ3QgMjAgXTsgdGhlbgogICAgICAgIGVjaG8gIiAgLi4u77yI5YWxICRjb3VudCDkuKrvvIzlj6rliJflh7rliY0gMjAg5Liq77yJIgogICAgZmkKZmkK
+#!/usr/bin/env bash
+#
+# count_txt.sh — 统计指定文件夹里有多少个 .txt 文件
+#
+# 用法:
+#   ./count_txt.sh              # 统计当前文件夹（含子文件夹）
+#   ./count_txt.sh 某个文件夹    # 统计指定文件夹
+#
+# 说明:
+#   - 递归统计，子文件夹里的 .txt 也算
+#   - 文件名带空格、带中文都能正确统计
+#   - 不统计隐藏目录（如 .git）里的文件，避免把仓库垃圾算进去
+#
+set -u
+
+target="${1:-.}"
+
+# 检查参数指向的是不是真实存在的目录
+if [ ! -e "$target" ]; then
+    echo "错误: '$target' 不存在" >&2
+    exit 1
+fi
+
+if [ ! -d "$target" ]; then
+    echo "错误: '$target' 不是文件夹（本脚本统计文件夹，单个文件请用 ls）" >&2
+    exit 1
+fi
+
+# 核心就这一行:
+#   find 找出所有 .txt 普通文件 -> wc -l 数出有几行（每行是一个文件路径）
+count=$(find "$target" -type f -name '*.txt' -not -path '*/.*' | wc -l | tr -d ' ')
+
+echo "文件夹: $target"
+echo ".txt 文件数量: $count"
+
+# 顺手把具体是哪些文件列出来，方便核对（文件多时只显示前 20 个）
+if [ "$count" -gt 0 ]; then
+    echo "清单:"
+    find "$target" -type f -name '*.txt' -not -path '*/.*' | head -20 | sed 's/^/  /'
+    if [ "$count" -gt 20 ]; then
+        echo "  ...（共 $count 个，只列出前 20 个）"
+    fi
+fi

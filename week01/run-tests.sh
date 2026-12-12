@@ -1,1 +1,23 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaApjZCAvZC9Eb2N1bWVudHMvcXdlbi1hZ2VudC90UWpyZW1qbHZYL2RlZmF1bHQvdHJhaW5lZS1ob21ld29yay93ZWVrMDEgfHwgZXhpdCAxCmVjaG8gIj09PT09IOa1i+ivlTQ6IOepuuebruW9lSA9PT09PSIKbWtkaXIgLXAgZW1wdHkKLi9jb3VudF90eHQuc2ggZW1wdHkKZWNobyAi6YCA5Ye656CBPSQ/IgplY2hvCmVjaG8gIj09PT09IOa1i+ivlTU6IOi3r+W+hOS4jeWtmOWcqCA9PT09PSIKLi9jb3VudF90eHQuc2ggbm9wZQplY2hvICLpgIDlh7rnoIE9JD8iCmVjaG8KZWNobyAiPT09PT0g5rWL6K+VNjog5Lyg5paH5Lu26ICM6Z2e55uu5b2VID09PT09IgouL2NvdW50X3R4dC5zaCBjb3VudF90eHQuc2gKZWNobyAi6YCA5Ye656CBPSQ/IgplY2hvCmVjaG8gIj09PT09IOa1i+ivlTc6IOeUqCBzaCDosIPnlKjvvIjlhbzlrrnmgKfvvIk9PT09PSIKc2ggY291bnRfdHh0LnNoIHQgfCBoZWFkIC0yCmVjaG8gIumAgOWHuueggT0kPyIKZWNobwplY2hvICI9PT09PSDmuIXnkIbmtYvor5XmlbDmja7vvIzlj6rnlZnkvZzkuJrmlofku7YgPT09PT0iCnJtIC1yZiB0IGVtcHR5CmxzIC1sYQplY2hvICJBTEwgVEVTVFMgRE9ORSIK
+#!/usr/bin/env bash
+cd /d/Documents/qwen-agent/tQjremjlvX/default/trainee-homework/week01 || exit 1
+echo "===== 测试4: 空目录 ====="
+mkdir -p empty
+./count_txt.sh empty
+echo "退出码=$?"
+echo
+echo "===== 测试5: 路径不存在 ====="
+./count_txt.sh nope
+echo "退出码=$?"
+echo
+echo "===== 测试6: 传文件而非目录 ====="
+./count_txt.sh count_txt.sh
+echo "退出码=$?"
+echo
+echo "===== 测试7: 用 sh 调用（兼容性）====="
+sh count_txt.sh t | head -2
+echo "退出码=$?"
+echo
+echo "===== 清理测试数据，只留作业文件 ====="
+rm -rf t empty
+ls -la
+echo "ALL TESTS DONE"
