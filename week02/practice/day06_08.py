@@ -1,1 +1,48 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiLnrKwgNi04IOWkqSDCtyDliJfooaggLyDlhYPnu4QgLyDlrZfnrKbkuLLmlrnms5UiIiIKCiMgLS0tLSDliJfooaggLS0tLQpsc3QgPSBbMywgMSwgMl0KbHN0LmFwcGVuZCg5KSAgICAgICAgICAgICAgICAgICMg5bC+6YOo5Yqg5LiA5LiqCmxzdC5leHRlbmQoWzcsIDhdKSAgICAgICAgICAgICAjIOaLvOaOpeWPpuS4gOS4quWIl+ihqApsc3QuaW5zZXJ0KDAsIDApICAgICAgICAgICAgICAgIyDmjIflrprkvY3nva7mj5LlhaUKcHJpbnQobHN0KQpsc3QucmVtb3ZlKDkpICAgICAgICAgICAgICAgICAgIyDmjInlgLzliKDnrKzkuIDkuKoKcG9wcGVkID0gbHN0LnBvcCgpICAgICAgICAgICAgICMg5oyJ5L2N572u5Yig5bm26L+U5ZueCnByaW50KGxzdCwgcG9wcGVkKQpsc3Quc29ydCgpICAgICAgICAgICAgICAgICAgICAgIyDljp/lnLDmjpLluo8KcHJpbnQobHN0LCBsc3RbOjotMV0pICAgICAgICAgICMg5Y+N6L2s55qE5LiA5Lu95ou36LSdCnByaW50KHNvcnRlZChsc3QsIHJldmVyc2U9VHJ1ZSkpICAgIyDkuI3mlLnliqjljp/liJfooajnmoTmjpLluo8KcHJpbnQobGVuKGxzdCksIGxzdFswXSwgbHN0Wy0xXSkKCiMg5YiX6KGo5bi455SoOiDmiJDlkZjjgIHorqHmlbDjgIHliIfniYfotYvlgLwKcHJpbnQoMiBpbiBsc3QsIGxzdC5jb3VudCgyKSkKbHN0MiA9IGxzdFs6XSAgICAgICAgICAgICAgICAgICMg5rWF5ou36LSdLCDmlLkgbHN0MiDkuI3lvbHlk40gbHN0CmxzdDJbMF0gPSA5OQpwcmludChsc3RbMF0sIGxzdDJbMF0pCgojIC0tLS0g5YWD57uEOiDkuI3lj6/lj5gsIOmAguWQiOW9kyLmiZPljIXnmoTlpJrkuKrov5Tlm57lgLwiIC0tLS0KcG9pbnQgPSAoMywgNCkKeCwgeSA9IHBvaW50ICAgICAgICAgICAgICAgICAgICMg6Kej5YyFCnByaW50KHgsIHkpCmEsIGIgPSAxLCAyCmEsIGIgPSBiLCBhICAgICAgICAgICAgICAgICAgICAjIOS6pOaNouS4jeeUqOS4tOaXtuWPmOmHjwpwcmludChhLCBiKQpwcmludChwb2ludC5jb3VudCgzKSwgcG9pbnQuaW5kZXgoNCkpCgojIOWHveaVsOi/lOWbnuWFg+e7hOeahOS+i+WtkApkZWYgbWluX21heChudW1zKToKICAgIHJldHVybiBtaW4obnVtcyksIG1heChudW1zKQpsbywgaGkgPSBtaW5fbWF4KGxzdCkKcHJpbnQobG8sIGhpKQoKIyAtLS0tIOWtl+espuS4suaWueazlSjnrKwgOCDlpKkpIC0tLS0KcyA9ICJoZWxsby13b3JsZCIKcHJpbnQocy5zcGxpdCgiLSIpKSAgICAgICAgICAgICMg5YiH5YiGCnByaW50KHMucGFydGl0aW9uKCItIikpICAgICAgICAjIOWIh+aIkCjliY0sIOWIhumalOespiwg5ZCOKQpwcmludChzLnVwcGVyKCksIHMudGl0bGUoKSkKcHJpbnQocy5zdGFydHN3aXRoKCJoZSIpLCBzLmVuZHN3aXRoKCJsZCIpKQpwcmludChzLmZpbmQoIndvcmxkIiksIHMuZmluZCgibm9wZSIpKSAgICAjIOaJvuS4jeWIsOi/lOWbniAtMQpwcmludCgiYSxiLCxjIi5zcGxpdCgiLCIpKSAgICAgIyDnqbrkuLLkuZ/kvJrkv53nlZkKcHJpbnQocy5jZW50ZXIoMTcsICIqIikpICAgICAgICMg5a+56b2QCnByaW50KCIxMjMiLmlzZGlnaXQoKSwgImFiIi5pc2FscGhhKCkpCg==
+#!/usr/bin/env python3
+"""第 6-8 天 · 列表 / 元组 / 字符串方法"""
+
+# ---- 列表 ----
+lst = [3, 1, 2]
+lst.append(9)                  # 尾部加一个
+lst.extend([7, 8])             # 拼接另一个列表
+lst.insert(0, 0)               # 指定位置插入
+print(lst)
+lst.remove(9)                  # 按值删第一个
+popped = lst.pop()             # 按位置删并返回
+print(lst, popped)
+lst.sort()                     # 原地排序
+print(lst, lst[::-1])          # 反转的一份拷贝
+print(sorted(lst, reverse=True))   # 不改动原列表的排序
+print(len(lst), lst[0], lst[-1])
+
+# 列表常用: 成员、计数、切片赋值
+print(2 in lst, lst.count(2))
+lst2 = lst[:]                  # 浅拷贝, 改 lst2 不影响 lst
+lst2[0] = 99
+print(lst[0], lst2[0])
+
+# ---- 元组: 不可变, 适合当"打包的多个返回值" ----
+point = (3, 4)
+x, y = point                   # 解包
+print(x, y)
+a, b = 1, 2
+a, b = b, a                    # 交换不用临时变量
+print(a, b)
+print(point.count(3), point.index(4))
+
+# 函数返回元组的例子
+def min_max(nums):
+    return min(nums), max(nums)
+lo, hi = min_max(lst)
+print(lo, hi)
+
+# ---- 字符串方法(第 8 天) ----
+s = "hello-world"
+print(s.split("-"))            # 切分
+print(s.partition("-"))        # 切成(前, 分隔符, 后)
+print(s.upper(), s.title())
+print(s.startswith("he"), s.endswith("ld"))
+print(s.find("world"), s.find("nope"))    # 找不到返回 -1
+print("a,b,,c".split(","))     # 空串也会保留
+print(s.center(17, "*"))       # 对齐
+print("123".isdigit(), "ab".isalpha())

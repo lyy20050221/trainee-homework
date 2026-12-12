@@ -1,1 +1,54 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiLnrKwgMjIg5aSpIMK3IOWvueixoeeahOW6j+WIl+WMlihKU09OKSIiIgppbXBvcnQganNvbgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCmJhc2UgPSBQYXRoKF9fZmlsZV9fKS5wYXJlbnQKcCA9IGJhc2UgLyAiX3RtcF9kYXkyMi5qc29uIgoKIyAtLS0tIOWtl+WFuC/liJfooaggLT4gSlNPTiDlrZfnrKbkuLIgLS0tLQpkYXRhID0gewogICAgIm5hbWUiOiAi6YCa6K6v5b2V56S65L6LIiwKICAgICJjb250YWN0cyI6IFsKICAgICAgICB7Im5hbWUiOiAi55SyIiwgImRlcHQiOiAi5oqA5pyv6YOoIiwgInRhZ3MiOiBbInB5IiwgImdvIl19LAogICAgICAgIHsibmFtZSI6ICLkuZkiLCAiZGVwdCI6ICLluILlnLrpg6gifSwKICAgIF0sCiAgICAiY291bnQiOiAyLAp9CnMgPSBqc29uLmR1bXBzKGRhdGEsIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTIpICAgIyBlbnN1cmVfYXNjaWk9RmFsc2Ug5Lit5paH5omN5LiN6L2s5LmJCnByaW50KHMpCgojIC0tLS0g5YaZ5YWl5paH5Lu2IC8g5LuO5paH5Lu26K+75ZueIC0tLS0KcC53cml0ZV90ZXh0KHMsIGVuY29kaW5nPSJ1dGYtOCIpCmxvYWRlZCA9IGpzb24ubG9hZHMocC5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikpCnByaW50KCLor7vlm57lkI7nsbvlnos6IiwgdHlwZShsb2FkZWQpLCB0eXBlKGxvYWRlZFsiY29udGFjdHMiXSksIHR5cGUobG9hZGVkWyJjb3VudCJdKSkKcHJpbnQoIuS4juWOn+aWh+S4gOiHtDoiLCBsb2FkZWQgPT0gZGF0YSkKCiMganNvbi5kdW1wIC8ganNvbi5sb2FkOiDnm7TmjqXlr7nnnYDmlofku7blr7nosaEKd2l0aCBvcGVuKHAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgIGpzb24uZHVtcChkYXRhLCBmLCBlbnN1cmVfYXNjaWk9RmFsc2UpCndpdGggb3BlbihwLCBlbmNvZGluZz0idXRmLTgiKSBhcyBmOgogICAgYWdhaW4gPSBqc29uLmxvYWQoZikKcHJpbnQoImR1bXAvbG9hZCDkuIDoh7Q6IiwgYWdhaW4gPT0gZGF0YSkKCiMgLS0tLSDnsbvlnovlr7nlupTlhbPns7sgLS0tLQpwcmludChqc29uLmxvYWRzKCd7ImEiOiAxfScpLCB0eXBlKGpzb24ubG9hZHMoJ3siYSI6IDF9JykpKSAgICAgIyDlr7nosaEgLT4gZGljdApwcmludChqc29uLmxvYWRzKCdbMSwgMl0nKSwgdHlwZShqc29uLmxvYWRzKCdbMSwgMl0nKSkpICAgICAgICAgIyDmlbDnu4QgLT4gbGlzdApwcmludChqc29uLmxvYWRzKCdudWxsJyksIGpzb24ubG9hZHMoJ3RydWUnKSkgICAgICAgICAgICAgICAgICAgIyBudWxsLT5Ob25lIHRydWUtPlRydWUKCiMgLS0tLSDoh6rlrprkuYnlr7nosaHmgI7kuYjluo/liJfljJYgLS0tLQpjbGFzcyBQZXJzb246CiAgICBkZWYgX19pbml0X18oc2VsZiwgbmFtZSwgZGVwdCk6CiAgICAgICAgc2VsZi5uYW1lID0gbmFtZQogICAgICAgIHNlbGYuZGVwdCA9IGRlcHQKCnBlcnNvbiA9IFBlcnNvbigi5LiZIiwgIuS6uuS6i+mDqCIpCiMg55u05o6lIGR1bXBzKHBlcnNvbikg5Lya5oqlIFR5cGVFcnJvciwg6ZyA6KaB5ZGK6K+J5a6D5oCO5LmI6L2sCnByaW50KGpzb24uZHVtcHMocGVyc29uLCBkZWZhdWx0PWxhbWJkYSBvOiBvLl9fZGljdF9fLCBlbnN1cmVfYXNjaWk9RmFsc2UpKQojIOWPjei/h+adpTog5LuOIEpTT04g6L+Y5Y6f5oiQ5a+56LGhCnJlc3RvcmVkID0ganNvbi5sb2FkcygneyJuYW1lIjogIuS4mSIsICJkZXB0IjogIuS6uuS6i+mDqCJ9JywKICAgICAgICAgICAgICAgICAgICAgIG9iamVjdF9ob29rPWxhbWJkYSBkOiBQZXJzb24oZFsibmFtZSJdLCBkWyJkZXB0Il0pKQpwcmludCh0eXBlKHJlc3RvcmVkKS5fX25hbWVfXywgcmVzdG9yZWQubmFtZSwgcmVzdG9yZWQuZGVwdCkKCnAudW5saW5rKCkKcHJpbnQoIuS4tOaXtuaWh+S7tuW3sua4heeQhjoiLCBub3QgcC5leGlzdHMoKSkK
+#!/usr/bin/env python3
+"""第 22 天 · 对象的序列化(JSON)"""
+import json
+from pathlib import Path
+
+base = Path(__file__).parent
+p = base / "_tmp_day22.json"
+
+# ---- 字典/列表 -> JSON 字符串 ----
+data = {
+    "name": "通讯录示例",
+    "contacts": [
+        {"name": "甲", "dept": "技术部", "tags": ["py", "go"]},
+        {"name": "乙", "dept": "市场部"},
+    ],
+    "count": 2,
+}
+s = json.dumps(data, ensure_ascii=False, indent=2)   # ensure_ascii=False 中文才不转义
+print(s)
+
+# ---- 写入文件 / 从文件读回 ----
+p.write_text(s, encoding="utf-8")
+loaded = json.loads(p.read_text(encoding="utf-8"))
+print("读回后类型:", type(loaded), type(loaded["contacts"]), type(loaded["count"]))
+print("与原文一致:", loaded == data)
+
+# json.dump / json.load: 直接对着文件对象
+with open(p, "w", encoding="utf-8") as f:
+    json.dump(data, f, ensure_ascii=False)
+with open(p, encoding="utf-8") as f:
+    again = json.load(f)
+print("dump/load 一致:", again == data)
+
+# ---- 类型对应关系 ----
+print(json.loads('{"a": 1}'), type(json.loads('{"a": 1}')))     # 对象 -> dict
+print(json.loads('[1, 2]'), type(json.loads('[1, 2]')))         # 数组 -> list
+print(json.loads('null'), json.loads('true'))                   # null->None true->True
+
+# ---- 自定义对象怎么序列化 ----
+class Person:
+    def __init__(self, name, dept):
+        self.name = name
+        self.dept = dept
+
+person = Person("丙", "人事部")
+# 直接 dumps(person) 会报 TypeError, 需要告诉它怎么转
+print(json.dumps(person, default=lambda o: o.__dict__, ensure_ascii=False))
+# 反过来: 从 JSON 还原成对象
+restored = json.loads('{"name": "丙", "dept": "人事部"}',
+                      object_hook=lambda d: Person(d["name"], d["dept"]))
+print(type(restored).__name__, restored.name, restored.dept)
+
+p.unlink()
+print("临时文件已清理:", not p.exists())

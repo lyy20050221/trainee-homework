@@ -1,1 +1,39 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiLnrKwgOS0xMCDlpKkgwrcg6ZuG5ZCIIC8g5a2X5YW4IiIiCgojIC0tLS0g6ZuG5ZCIOiDljrvph43jgIHkuqTlubblt64gLS0tLQphID0gezEsIDIsIDMsIDN9ICAgICAgICAgICAgICAgIyDoh6rliqjljrvph40gLT4gezEsIDIsIDN9CmIgPSB7MywgNCwgNX0KcHJpbnQoYSwgYikKcHJpbnQoYSB8IGIpICAgICAgICAgICAgICAgICAgICMg5bm26ZuGCnByaW50KGEgJiBiKSAgICAgICAgICAgICAgICAgICAjIOS6pOmbhgpwcmludChhIC0gYikgICAgICAgICAgICAgICAgICAgIyDlt67pm4YKcHJpbnQoYSBeIGIpICAgICAgICAgICAgICAgICAgICMg5a+556ew5beuKOWPquWcqOS4gOi+ueWHuueOsOeahCkKYS5hZGQoOSkKYS5kaXNjYXJkKDkpICAgICAgICAgICAgICAgICAgICMg5YigLCDkuI3lrZjlnKjkuZ/kuI3miqXplJkKcHJpbnQoMyBpbiBhKSAgICAgICAgICAgICAgICAgICMg5oiQ5ZGY5Yik5patIE8oMSkKCiMg6ZuG5ZCI5YGa5Y676YeN55qE5a6e6ZmF55So5rOVCndvcmRzID0gWyJweSIsICJnbyIsICJweSIsICJycyIsICJnbyJdCnByaW50KHNvcnRlZChzZXQod29yZHMpKSkKCiMgLS0tLSDlrZflhbggLS0tLQpkID0geyJuYW1lIjogIuWwj+aYjiIsICJkZXB0IjogIuaKgOacr+mDqCJ9CmRbInJvbGUiXSA9ICLlt6XnqIvluIgiICAgICAgICAgICAgIyDmlrDlop7plK4KcHJpbnQoZFsibmFtZSJdLCBkLmdldCgiYWdlIiwgMCkpICAgIyBnZXQg5bim6buY6K6k5YC8LCDkuI3mipvplJkKcHJpbnQobGlzdChkLmtleXMoKSksIGxpc3QoZC52YWx1ZXMoKSksIGxpc3QoZC5pdGVtcygpKSkKZm9yIGssIHYgaW4gZC5pdGVtcygpOgogICAgcHJpbnQoZiIgIHtrfSA9IHt2fSIpCmQudXBkYXRlKHsiZGVwdCI6ICLlubPlj7Dpg6giLCAibGV2ZWwiOiAzfSkgICAjIOaJuemHj+abtOaWsApwcmludChkKQpkZWwgZFsibGV2ZWwiXSAgICAgICAgICAgICAgICAgIyDliKDplK4KcHJpbnQoImxldmVsIiBpbiBkKQoKIyDnu5/orqHnsbvnlKjms5Uo56ysIDIg5ZGo5Lqk5LuY6ISa5pys55qE5qC45b+D5bCx5piv6L+Z5LiqKQpmcm9tIGNvbGxlY3Rpb25zIGltcG9ydCBDb3VudGVyLCBkZWZhdWx0ZGljdApkZXB0cyA9IFsi5oqAIiwgIuaKgCIsICLluIIiLCAi5oqAIiwgIuW4giIsICLkuroiXQpwcmludChDb3VudGVyKGRlcHRzKSkgICAgICAgICAgIyDorqHmlbAKZ3JvdXBzID0gZGVmYXVsdGRpY3QobGlzdCkKZm9yIHBlcnNvbiwgZGVwIGluIFsoIueUsiIsICLmioAiKSwgKCLkuZkiLCAi5oqAIiksICgi5LiZIiwgIuW4giIpXToKICAgIGdyb3Vwc1tkZXBdLmFwcGVuZChwZXJzb24pCnByaW50KGRpY3QoZ3JvdXBzKSkK
+#!/usr/bin/env python3
+"""第 9-10 天 · 集合 / 字典"""
+
+# ---- 集合: 去重、交并差 ----
+a = {1, 2, 3, 3}               # 自动去重 -> {1, 2, 3}
+b = {3, 4, 5}
+print(a, b)
+print(a | b)                   # 并集
+print(a & b)                   # 交集
+print(a - b)                   # 差集
+print(a ^ b)                   # 对称差(只在一边出现的)
+a.add(9)
+a.discard(9)                   # 删, 不存在也不报错
+print(3 in a)                  # 成员判断 O(1)
+
+# 集合做去重的实际用法
+words = ["py", "go", "py", "rs", "go"]
+print(sorted(set(words)))
+
+# ---- 字典 ----
+d = {"name": "小明", "dept": "技术部"}
+d["role"] = "工程师"            # 新增键
+print(d["name"], d.get("age", 0))   # get 带默认值, 不抛错
+print(list(d.keys()), list(d.values()), list(d.items()))
+for k, v in d.items():
+    print(f"  {k} = {v}")
+d.update({"dept": "平台部", "level": 3})   # 批量更新
+print(d)
+del d["level"]                 # 删键
+print("level" in d)
+
+# 统计类用法(第 2 周交付脚本的核心就是这个)
+from collections import Counter, defaultdict
+depts = ["技", "技", "市", "技", "市", "人"]
+print(Counter(depts))          # 计数
+groups = defaultdict(list)
+for person, dep in [("甲", "技"), ("乙", "技"), ("丙", "市")]:
+    groups[dep].append(person)
+print(dict(groups))

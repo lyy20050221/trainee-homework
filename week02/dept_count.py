@@ -1,1 +1,82 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiIKZGVwdF9jb3VudC5weSDigJQg6K+75LiA5LiqIEpTT04g6YCa6K6v5b2V5paH5Lu277yM5oyJ6YOo6Zeo57uf6K6h5Lq65pWw5ZCO5omT5Y2w5Ye65p2lCgrnlKjms5U6CiAgICBweXRob24gZGVwdF9jb3VudC5weSAgICAgICAgICAgICAgICAgIyDor7vlkIznm67lvZXkuIvnmoQgY29udGFjdHMuanNvbgogICAgcHl0aG9uIGRlcHRfY291bnQucHkg5oiR55qE6YCa6K6v5b2VLmpzb24gICAjIOivu+aMh+WumuaWh+S7tgoKSlNPTiDmlK/mjIHkuKTnp43luLjop4Hlhpnms5U6CiAgICBbIHsibmFtZSI6IC4uLiwgImRlcHQiOiAuLi59LCAuLi4gXSAgICAgICAgICAgICMg55u05o6l5piv5YiX6KGoCiAgICB7ICJjb250YWN0cyI6IFsgey4uLn0sIC4uLiBdIH0gICAgICAgICAgICAgICAgICMg5YyF5Zyo5LiA5bGCIGNvbnRhY3RzIOmHjArpg6jpl6jlrZfmrrXlkI3lhbzlrrkgZGVwdCAvIGRlcGFydG1lbnQgLyDpg6jpl6gg5LiJ56eN5YaZ5rOVOwrnvLrpg6jpl6jnmoTkurrlvZLlhaXjgIzmnKrloavpg6jpl6jjgI3vvIzkuI3kvJrmvI/nu5/orqHjgIIKIiIiCgppbXBvcnQganNvbgppbXBvcnQgc3lzCmZyb20gY29sbGVjdGlvbnMgaW1wb3J0IENvdW50ZXIKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpERVBUX0tFWVMgPSAoImRlcHQiLCAiZGVwYXJ0bWVudCIsICLpg6jpl6giKQpOT19ERVBUID0gIuacquWhq+mDqOmXqCIKCgpkZWYgbG9hZF9jb250YWN0cyhwYXRoOiBQYXRoKSAtPiBsaXN0OgogICAgIiIi6K+75paH5Lu25bm26Kej5p6Q5Ye65Lq65ZGY5YiX6KGo77yb5Ye66ZSZ5pe257uZ5Ye66IO955yL5oeC55qE5oql6ZSZ5bm26YCA5Ye644CCIiIiCiAgICBpZiBub3QgcGF0aC5leGlzdHMoKToKICAgICAgICBwcmludChmIumUmeivrzog5om+5LiN5Yiw5paH5Lu2IHtwYXRofSIsIGZpbGU9c3lzLnN0ZGVycikKICAgICAgICBzeXMuZXhpdCgxKQogICAgdHJ5OgogICAgICAgICMgdXRmLTgtc2lnOiDlhbzlrrkgV2luZG93cyDorrDkuovmnKwv57yW6L6R5Zmo5bi45bim55qEIEJPTSDlpLTvvIzmsqHmnIkgQk9NIOS5n+ato+W4uOivuwogICAgICAgIGRhdGEgPSBqc29uLmxvYWRzKHBhdGgucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOC1zaWciKSkKICAgIGV4Y2VwdCBqc29uLkpTT05EZWNvZGVFcnJvciBhcyBlOgogICAgICAgIHByaW50KGYi6ZSZ6K+vOiB7cGF0aH0g5LiN5piv5ZCI5rOV55qEIEpTT07vvIjnrKwge2UubGluZW5vfSDooYw6IHtlLm1zZ33vvIkiLAogICAgICAgICAgICAgIGZpbGU9c3lzLnN0ZGVycikKICAgICAgICBzeXMuZXhpdCgxKQogICAgZXhjZXB0IFVuaWNvZGVEZWNvZGVFcnJvcjoKICAgICAgICBwcmludChmIumUmeivrzoge3BhdGh9IOS4jeaYryBVVEYtOCDnvJbnoIHnmoTmlofmnKwiLCBmaWxlPXN5cy5zdGRlcnIpCiAgICAgICAgc3lzLmV4aXQoMSkKCiAgICBpZiBpc2luc3RhbmNlKGRhdGEsIGxpc3QpOgogICAgICAgIHJldHVybiBkYXRhCiAgICBpZiBpc2luc3RhbmNlKGRhdGEsIGRpY3QpIGFuZCBpc2luc3RhbmNlKGRhdGEuZ2V0KCJjb250YWN0cyIpLCBsaXN0KToKICAgICAgICByZXR1cm4gZGF0YVsiY29udGFjdHMiXQogICAgcHJpbnQoIumUmeivrzogSlNPTiDpobblsYLml6LkuI3mmK/liJfooajvvIzkuZ/msqHmnIkgY29udGFjdHMg5YiX6KGo5a2X5q61IiwgZmlsZT1zeXMuc3RkZXJyKQogICAgc3lzLmV4aXQoMSkKCgpkZWYgZGVwdF9vZihwZXJzb24pIC0+IHN0cjoKICAgICIiIuS7juS4gOadoeiusOW9lemHjOWPluWHuumDqOmXqOWQje+8m+WPluS4jeWIsOWwseW9kuWFpeacquWhq+mDqOmXqOOAgiIiIgogICAgaWYgbm90IGlzaW5zdGFuY2UocGVyc29uLCBkaWN0KToKICAgICAgICByZXR1cm4gTk9fREVQVAogICAgZm9yIGtleSBpbiBERVBUX0tFWVM6CiAgICAgICAgaWYga2V5IGluIHBlcnNvbiBhbmQgcGVyc29uW2tleV06CiAgICAgICAgICAgIHJldHVybiBzdHIocGVyc29uW2tleV0pCiAgICByZXR1cm4gTk9fREVQVAoKCmRlZiBtYWluKCkgLT4gTm9uZToKICAgIGlmIGxlbihzeXMuYXJndikgPiAxOgogICAgICAgIHBhdGggPSBQYXRoKHN5cy5hcmd2WzFdKQogICAgZWxzZToKICAgICAgICBwYXRoID0gUGF0aChfX2ZpbGVfXykud2l0aF9uYW1lKCJjb250YWN0cy5qc29uIikKCiAgICBwZW9wbGUgPSBsb2FkX2NvbnRhY3RzKHBhdGgpCiAgICBpZiBub3QgcGVvcGxlOgogICAgICAgIHByaW50KCLpgJrorq/lvZXmmK/nqbrnmoTvvIzmsqHmnInlj6/nu5/orqHnmoTkurrjgIIiKQogICAgICAgIHJldHVybgoKICAgIGNvdW50ZXIgPSBDb3VudGVyKGRlcHRfb2YocCkgZm9yIHAgaW4gcGVvcGxlKQoKICAgIHdpZHRoID0gbWF4KGxlbihkKSBmb3IgZCBpbiBjb3VudGVyKSArIDIKICAgIHByaW50KGYi6YCa6K6v5b2VOiB7cGF0aC5uYW1lfSAgICDmgLvkurrmlbA6IHtsZW4ocGVvcGxlKX0iKQogICAgcHJpbnQoIi0iICogKHdpZHRoICsgMTIpKQogICAgZm9yIGRlcHQsIG4gaW4gY291bnRlci5tb3N0X2NvbW1vbigpOgogICAgICAgIHByaW50KGYie2RlcHQ6PHt3aWR0aH19e246PjN9IOS6uiIpCiAgICBwcmludCgiLSIgKiAod2lkdGggKyAxMikpCiAgICBwcmludChmIuWFsSB7bGVuKGNvdW50ZXIpfSDkuKrpg6jpl6giKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""
+dept_count.py — 读一个 JSON 通讯录文件，按部门统计人数后打印出来
+
+用法:
+    python dept_count.py                 # 读同目录下的 contacts.json
+    python dept_count.py 我的通讯录.json   # 读指定文件
+
+JSON 支持两种常见写法:
+    [ {"name": ..., "dept": ...}, ... ]            # 直接是列表
+    { "contacts": [ {...}, ... ] }                 # 包在一层 contacts 里
+部门字段名兼容 dept / department / 部门 三种写法;
+缺部门的人归入「未填部门」，不会漏统计。
+"""
+
+import json
+import sys
+from collections import Counter
+from pathlib import Path
+
+DEPT_KEYS = ("dept", "department", "部门")
+NO_DEPT = "未填部门"
+
+
+def load_contacts(path: Path) -> list:
+    """读文件并解析出人员列表；出错时给出能看懂的报错并退出。"""
+    if not path.exists():
+        print(f"错误: 找不到文件 {path}", file=sys.stderr)
+        sys.exit(1)
+    try:
+        # utf-8-sig: 兼容 Windows 记事本/编辑器常带的 BOM 头，没有 BOM 也正常读
+        data = json.loads(path.read_text(encoding="utf-8-sig"))
+    except json.JSONDecodeError as e:
+        print(f"错误: {path} 不是合法的 JSON（第 {e.lineno} 行: {e.msg}）",
+              file=sys.stderr)
+        sys.exit(1)
+    except UnicodeDecodeError:
+        print(f"错误: {path} 不是 UTF-8 编码的文本", file=sys.stderr)
+        sys.exit(1)
+
+    if isinstance(data, list):
+        return data
+    if isinstance(data, dict) and isinstance(data.get("contacts"), list):
+        return data["contacts"]
+    print("错误: JSON 顶层既不是列表，也没有 contacts 列表字段", file=sys.stderr)
+    sys.exit(1)
+
+
+def dept_of(person) -> str:
+    """从一条记录里取出部门名；取不到就归入未填部门。"""
+    if not isinstance(person, dict):
+        return NO_DEPT
+    for key in DEPT_KEYS:
+        if key in person and person[key]:
+            return str(person[key])
+    return NO_DEPT
+
+
+def main() -> None:
+    if len(sys.argv) > 1:
+        path = Path(sys.argv[1])
+    else:
+        path = Path(__file__).with_name("contacts.json")
+
+    people = load_contacts(path)
+    if not people:
+        print("通讯录是空的，没有可统计的人。")
+        return
+
+    counter = Counter(dept_of(p) for p in people)
+
+    width = max(len(d) for d in counter) + 2
+    print(f"通讯录: {path.name}    总人数: {len(people)}")
+    print("-" * (width + 12))
+    for dept, n in counter.most_common():
+        print(f"{dept:<{width}}{n:>3} 人")
+    print("-" * (width + 12))
+    print(f"共 {len(counter)} 个部门")
+
+
+if __name__ == "__main__":
+    main()

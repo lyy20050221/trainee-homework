@@ -1,1 +1,16 @@
-ewogICJjb250YWN0cyI6IFsKICAgIHsgIm5hbWUiOiAi5byg5LyfIiwgICAiZGVwdCI6ICLmioDmnK/pg6giLCAicm9sZSI6ICLlkI7nq6/lt6XnqIvluIgiIH0sCiAgICB7ICJuYW1lIjogIuadjuWonCIsICAgImRlcHQiOiAi5oqA5pyv6YOoIiwgInJvbGUiOiAi5YmN56uv5bel56iL5biIIiB9LAogICAgeyAibmFtZSI6ICLnjovlvLoiLCAgICJkZXB0IjogIuaKgOacr+mDqCIsICJyb2xlIjogIua1i+ivleW3peeoi+W4iCIgfSwKICAgIHsgIm5hbWUiOiAi6LW15pWPIiwgICAiZGVwdCI6ICLmioDmnK/pg6giLCAicm9sZSI6ICLov5Dnu7Tlt6XnqIvluIgiIH0sCiAgICB7ICJuYW1lIjogIuWImOa0iyIsICAgImRlcHQiOiAi5biC5Zy66YOoIiwgInJvbGUiOiAi5biC5Zy65LiT5ZGYIiB9LAogICAgeyAibmFtZSI6ICLpmYjpnZkiLCAgICJkZXB0IjogIuW4guWcuumDqCIsICJyb2xlIjogIuWTgeeJjOe7j+eQhiIgfSwKICAgIHsgIm5hbWUiOiAi5p2o5biGIiwgICAiZGVwdCI6ICLkurrkuovpg6giLCAicm9sZSI6ICLmi5vogZjkuJPlkZgiIH0sCiAgICB7ICJuYW1lIjogIum7hOejiiIsICAgImRlcHQiOiAi5Lq65LqL6YOoIiwgInJvbGUiOiAiSFJCUCIgfSwKICAgIHsgIm5hbWUiOiAi5ZGo5rabIiwgICAiZGVwdCI6ICLkurrkuovpg6giLCAicm9sZSI6ICLolqrphazkuJPlkZgiIH0sCiAgICB7ICJuYW1lIjogIuWQtOWAqSIsICAgInJvbGUiOiAi5a6e5Lmg55SfIiB9LAogICAgeyAibmFtZSI6ICLlvpDno4oiLCAgICJkZXBhcnRtZW50IjogIui0ouWKoemDqCIsICJyb2xlIjogIuS8muiuoSIgfSwKICAgIHsgIm5hbWUiOiAi5a2Z5Li9IiwgICAi6YOo6ZeoIjogIui0ouWKoemDqCIsICJyb2xlIjogIuWHuue6syIgfQogIF0KfQo=
+{
+  "contacts": [
+    { "name": "张伟",   "dept": "技术部", "role": "后端工程师" },
+    { "name": "李娜",   "dept": "技术部", "role": "前端工程师" },
+    { "name": "王强",   "dept": "技术部", "role": "测试工程师" },
+    { "name": "赵敏",   "dept": "技术部", "role": "运维工程师" },
+    { "name": "刘洋",   "dept": "市场部", "role": "市场专员" },
+    { "name": "陈静",   "dept": "市场部", "role": "品牌经理" },
+    { "name": "杨帆",   "dept": "人事部", "role": "招聘专员" },
+    { "name": "黄磊",   "dept": "人事部", "role": "HRBP" },
+    { "name": "周涛",   "dept": "人事部", "role": "薪酬专员" },
+    { "name": "吴倩",   "role": "实习生" },
+    { "name": "徐磊",   "department": "财务部", "role": "会计" },
+    { "name": "孙丽",   "部门": "财务部", "role": "出纳" }
+  ]
+}

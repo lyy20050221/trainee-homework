@@ -1,1 +1,69 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiLnrKwgMjEg5aSpIMK3IOaWh+S7tuivu+WGmeWSjOW8guW4uOWkhOeQhiIiIgppbXBvcnQgb3MKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpiYXNlID0gUGF0aChfX2ZpbGVfXykucGFyZW50CnRtcCA9IGJhc2UgLyAiX3RtcF9kYXkyMSIKdG1wLm1rZGlyKGV4aXN0X29rPVRydWUpCgojIC0tLS0g5YaZ5paH5Lu2OiB3aXRoIOivreWPpeS/neivgeiHquWKqOWFs+mXrSAtLS0tCnAgPSB0bXAgLyAibm90ZS50eHQiCndpdGggb3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6ICAgICAgIyB3PeimhuebluWGmQogICAgZi53cml0ZSgi56ys5LiA6KGMXG7nrKzkuozooYxcbiIpCndpdGggb3BlbihwLCAiYSIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6ICAgICAgIyBhPei/veWKoAogICAgZi53cml0ZSgi56ys5LiJ6KGMXG4iKQoKIyAtLS0tIOivu+aWh+S7tjog5LiJ56eN5pa55byPIC0tLS0Kd2l0aCBvcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICBwcmludCgicmVhZCgpOiIsIHJlcHIoZi5yZWFkKCkpKQp3aXRoIG9wZW4ocCwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgIHByaW50KCJyZWFkbGluZXMoKToiLCBmLnJlYWRsaW5lcygpKQp3aXRoIG9wZW4ocCwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgIGZvciBsaW5lIGluIGY6ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIyDpgJDooYzov63ku6MsIOacgOecgeWGheWtmAogICAgICAgIHByaW50KCLpgJDooYw6IiwgbGluZS5zdHJpcCgpKQoKIyBwYXRobGliIOeahOS+v+aNt+WGmeazlSjkuqTku5johJrmnKzph4znlKjnmoTlsLHmmK/lroMpCnRleHQgPSBwLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKQpwcmludCgicGF0aGxpYiDor7s6IiwgdGV4dC5jb3VudCgiXG4iKSwgIuihjCIpCnAud3JpdGVfdGV4dCh0ZXh0ICsgIuesrOWbm+ihjFxuIiwgZW5jb2Rpbmc9InV0Zi04IikKCiMgLS0tLSDlvILluLjlpITnkIY6IHRyeSAvIGV4Y2VwdCAvIGVsc2UgLyBmaW5hbGx5IC0tLS0KZGVmIHNhZmVfZGl2KGEsIGIpOgogICAgdHJ5OgogICAgICAgIHIgPSBhIC8gYgogICAgZXhjZXB0IFplcm9EaXZpc2lvbkVycm9yOgogICAgICAgIHByaW50KCIgIOaKk+WIsOmZpOmbtumUmeivrywg6L+U5ZueIE5vbmUiKQogICAgICAgIHJldHVybiBOb25lCiAgICBleGNlcHQgVHlwZUVycm9yIGFzIGU6CiAgICAgICAgcHJpbnQoZiIgIOexu+Wei+S4jeWvuToge2V9IikKICAgICAgICByZXR1cm4gTm9uZQogICAgZWxzZToKICAgICAgICBwcmludCgiICDmsqHlh7rlvILluLjmiY3kvJrotbDov5nph4wiKQogICAgICAgIHJldHVybiByCiAgICBmaW5hbGx5OgogICAgICAgIHByaW50KCIgIGZpbmFsbHkg5oC75Lya5omn6KGMKOW4uOeUqOS6jumHiuaUvui1hOa6kCkiKQoKcHJpbnQoc2FmZV9kaXYoMTAsIDIpKQpwcmludChzYWZlX2RpdigxMCwgMCkpCnByaW50KHNhZmVfZGl2KDEwLCAieCIpKQoKIyDkuLvliqjmipvlvILluLggKyDoh6rlrprkuYnlvILluLgKY2xhc3MgTm90UG9zaXRpdmVFcnJvcihWYWx1ZUVycm9yKToKICAgIHBhc3MKCmRlZiByZXF1aXJlX3Bvc2l0aXZlKG4pOgogICAgaWYgbiA8PSAwOgogICAgICAgIHJhaXNlIE5vdFBvc2l0aXZlRXJyb3IoZiJ7bn0g5LiN5piv5q2j5pWwIikKICAgIHJldHVybiBuCgp0cnk6CiAgICByZXF1aXJlX3Bvc2l0aXZlKC0zKQpleGNlcHQgTm90UG9zaXRpdmVFcnJvciBhcyBlOgogICAgcHJpbnQoIuiHquWumuS5ieW8guW4uDoiLCBlKQoKIyDmuIXnkIbkuLTml7bmlofku7YKZm9yIGYgaW4gdG1wLml0ZXJkaXIoKToKICAgIGYudW5saW5rKCkKdG1wLnJtZGlyKCkKcHJpbnQoIuS4tOaXtuaWh+S7tuW3sua4heeQhjoiLCBub3QgdG1wLmV4aXN0cygpKQo=
+#!/usr/bin/env python3
+"""第 21 天 · 文件读写和异常处理"""
+import os
+from pathlib import Path
+
+base = Path(__file__).parent
+tmp = base / "_tmp_day21"
+tmp.mkdir(exist_ok=True)
+
+# ---- 写文件: with 语句保证自动关闭 ----
+p = tmp / "note.txt"
+with open(p, "w", encoding="utf-8") as f:      # w=覆盖写
+    f.write("第一行\n第二行\n")
+with open(p, "a", encoding="utf-8") as f:      # a=追加
+    f.write("第三行\n")
+
+# ---- 读文件: 三种方式 ----
+with open(p, encoding="utf-8") as f:
+    print("read():", repr(f.read()))
+with open(p, encoding="utf-8") as f:
+    print("readlines():", f.readlines())
+with open(p, encoding="utf-8") as f:
+    for line in f:                              # 逐行迭代, 最省内存
+        print("逐行:", line.strip())
+
+# pathlib 的便捷写法(交付脚本里用的就是它)
+text = p.read_text(encoding="utf-8")
+print("pathlib 读:", text.count("\n"), "行")
+p.write_text(text + "第四行\n", encoding="utf-8")
+
+# ---- 异常处理: try / except / else / finally ----
+def safe_div(a, b):
+    try:
+        r = a / b
+    except ZeroDivisionError:
+        print("  抓到除零错误, 返回 None")
+        return None
+    except TypeError as e:
+        print(f"  类型不对: {e}")
+        return None
+    else:
+        print("  没出异常才会走这里")
+        return r
+    finally:
+        print("  finally 总会执行(常用于释放资源)")
+
+print(safe_div(10, 2))
+print(safe_div(10, 0))
+print(safe_div(10, "x"))
+
+# 主动抛异常 + 自定义异常
+class NotPositiveError(ValueError):
+    pass
+
+def require_positive(n):
+    if n <= 0:
+        raise NotPositiveError(f"{n} 不是正数")
+    return n
+
+try:
+    require_positive(-3)
+except NotPositiveError as e:
+    print("自定义异常:", e)
+
+# 清理临时文件
+for f in tmp.iterdir():
+    f.unlink()
+tmp.rmdir()
+print("临时文件已清理:", not tmp.exists())

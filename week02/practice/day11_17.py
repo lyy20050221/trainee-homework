@@ -1,1 +1,68 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiLnrKwgMTEtMTcg5aSpIMK3IOWHveaVsDog5a6a5LmJ44CB5Y+C5pWw44CB5L2c55So5Z+f44CBbGFtYmRh44CB6YCS5b2SIiIiCgojIC0tLS0g5a6a5LmJ5LiO6L+U5Zue5YC8IC0tLS0KZGVmIGdyZWV0KG5hbWUsIGdyZWV0aW5nPSLkvaDlpb0iKTogICAgICAjIOm7mOiupOWPguaVsAogICAgcmV0dXJuIGYie2dyZWV0aW5nfSwge25hbWV9IgpwcmludChncmVldCgi5bCP5piOIikpCnByaW50KGdyZWV0KCLlsI/mmI4iLCBncmVldGluZz0i5pep5LiK5aW9IikpICAgIyDlhbPplK7lrZflj4LmlbAKCmRlZiBzdGF0cygqbnVtcyk6ICAgICAgICAgICAgICAgICAgICAgICMg5Y+v5Y+Y5L2N572u5Y+C5pWwIC0+IOWFg+e7hAogICAgaWYgbm90IG51bXM6CiAgICAgICAgcmV0dXJuIE5vbmUKICAgIHJldHVybiBzdW0obnVtcykgLyBsZW4obnVtcyksIG1heChudW1zKSwgbWluKG51bXMpCnByaW50KHN0YXRzKDEsIDIsIDMsIDQpKQpwcmludChzdGF0cygpKQoKZGVmIHNob3coKiprdyk6ICAgICAgICAgICAgICAgICAgICAgICAgIyDlj6/lj5jlhbPplK7lrZflj4LmlbAgLT4g5a2X5YW4CiAgICBmb3IgaywgdiBpbiBrdy5pdGVtcygpOgogICAgICAgIHByaW50KGYiICB7a309e3Z9IikKc2hvdyhjaXR5PSLmsojpmLMiLCB0ZW1wPS01KQoKIyAtLS0tIOS9nOeUqOWfnzog5bGA6YOoIC8gZ2xvYmFsIC8gbm9ubG9jYWwgLS0tLQp0b3RhbCA9IDAKZGVmIGFkZChuKToKICAgIGdsb2JhbCB0b3RhbCAgICAgICAgICAgICAgICAgICAgICMg5pS55YWo5bGA5Y+Y6YeP6KaB5aOw5piOCiAgICB0b3RhbCArPSBuCmFkZCg1KTsgYWRkKDcpCnByaW50KHRvdGFsKQoKZGVmIG91dGVyKCk6CiAgICBjbnQgPSAwCiAgICBkZWYgaW5uZXIoKToKICAgICAgICBub25sb2NhbCBjbnQgICAgICAgICAgICAgICAgICMg5pS55aSW5bGC5Ye95pWw55qE5Y+Y6YePCiAgICAgICAgY250ICs9IDEKICAgICAgICByZXR1cm4gY250CiAgICBpbm5lcigpOyBpbm5lcigpCiAgICByZXR1cm4gaW5uZXIoKQpwcmludChvdXRlcigpKSAgICAgICAgICAgICAgICAgICAgICAgIyAzLCDpl63ljIXorqHmlbAKCiMgLS0tLSBsYW1iZGEgLyDpq5jpmLblh73mlbAgLS0tLQpudW1zID0gWzMsIDEsIDQsIDEsIDUsIDksIDIsIDZdCnByaW50KHNvcnRlZChudW1zLCBrZXk9bGFtYmRhIHg6IC14KSkgICAgICAgICAgICAjIOmZjeW6jwpwYWlycyA9IFsoIueUsiIsIDMpLCAoIuS5mSIsIDEpLCAoIuS4mSIsIDIpXQpwcmludChzb3J0ZWQocGFpcnMsIGtleT1sYW1iZGEgcDogcFsxXSkpICAgICAgICAgIyDmjInnrKzkuozkuKrlhYPntKDmjpIKcHJpbnQobGlzdChtYXAobGFtYmRhIHg6IHggKiB4LCBudW1zWzo0XSkpKQpwcmludChsaXN0KGZpbHRlcihsYW1iZGEgeDogeCAlIDIsIG51bXMpKSkKZnJvbSBmdW5jdG9vbHMgaW1wb3J0IHJlZHVjZQpwcmludChyZWR1Y2UobGFtYmRhIGEsIGI6IGEgKyBiLCBudW1zKSkgICAgICAgICAgIyDmsYLlkowKCiMgLS0tLSDpgJLlvZIgLS0tLQpkZWYgZmFjdChuKToKICAgIHJldHVybiAxIGlmIG4gPD0gMSBlbHNlIG4gKiBmYWN0KG4gLSAxKQpwcmludChmYWN0KDUpKSAgICAgICAgICAgICAgICAgICAgICAgIyAxMjAKCmRlZiBmaWIobiwgbWVtbz17fSk6ICAgICAgICAgICAgICAgICAjIOW4puiusOW/huWMlueahOmAkuW9kgogICAgaWYgbiA8IDI6CiAgICAgICAgcmV0dXJuIG4KICAgIGlmIG4gbm90IGluIG1lbW86CiAgICAgICAgbWVtb1tuXSA9IGZpYihuIC0gMSwgbWVtbykgKyBmaWIobiAtIDIsIG1lbW8pCiAgICByZXR1cm4gbWVtb1tuXQpwcmludChbZmliKGkpIGZvciBpIGluIHJhbmdlKDEwKV0pCgojIC0tLS0g5paH5qGj5a2X56ym5Liy5LiO57G75Z6L5qCH5rOoIC0tLS0KZGVmIGNsYW1wKHY6IGZsb2F0LCBsbzogZmxvYXQgPSAwLjAsIGhpOiBmbG9hdCA9IDEuMCkgLT4gZmxvYXQ6CiAgICAiIiLmioogdiDpmZDliLblnKggW2xvLCBoaV0g5Yy66Ze05YaF44CCIiIiCiAgICByZXR1cm4gbWF4KGxvLCBtaW4oaGksIHYpKQpwcmludChjbGFtcCgxLjUpLCBjbGFtcCgtMC4zKSwgY2xhbXAoMC41KSkKcHJpbnQoY2xhbXAuX19kb2NfXykK
+#!/usr/bin/env python3
+"""第 11-17 天 · 函数: 定义、参数、作用域、lambda、递归"""
+
+# ---- 定义与返回值 ----
+def greet(name, greeting="你好"):      # 默认参数
+    return f"{greeting}, {name}"
+print(greet("小明"))
+print(greet("小明", greeting="早上好"))   # 关键字参数
+
+def stats(*nums):                      # 可变位置参数 -> 元组
+    if not nums:
+        return None
+    return sum(nums) / len(nums), max(nums), min(nums)
+print(stats(1, 2, 3, 4))
+print(stats())
+
+def show(**kw):                        # 可变关键字参数 -> 字典
+    for k, v in kw.items():
+        print(f"  {k}={v}")
+show(city="沈阳", temp=-5)
+
+# ---- 作用域: 局部 / global / nonlocal ----
+total = 0
+def add(n):
+    global total                     # 改全局变量要声明
+    total += n
+add(5); add(7)
+print(total)
+
+def outer():
+    cnt = 0
+    def inner():
+        nonlocal cnt                 # 改外层函数的变量
+        cnt += 1
+        return cnt
+    inner(); inner()
+    return inner()
+print(outer())                       # 3, 闭包计数
+
+# ---- lambda / 高阶函数 ----
+nums = [3, 1, 4, 1, 5, 9, 2, 6]
+print(sorted(nums, key=lambda x: -x))            # 降序
+pairs = [("甲", 3), ("乙", 1), ("丙", 2)]
+print(sorted(pairs, key=lambda p: p[1]))         # 按第二个元素排
+print(list(map(lambda x: x * x, nums[:4])))
+print(list(filter(lambda x: x % 2, nums)))
+from functools import reduce
+print(reduce(lambda a, b: a + b, nums))          # 求和
+
+# ---- 递归 ----
+def fact(n):
+    return 1 if n <= 1 else n * fact(n - 1)
+print(fact(5))                       # 120
+
+def fib(n, memo={}):                 # 带记忆化的递归
+    if n < 2:
+        return n
+    if n not in memo:
+        memo[n] = fib(n - 1, memo) + fib(n - 2, memo)
+    return memo[n]
+print([fib(i) for i in range(10)])
+
+# ---- 文档字符串与类型标注 ----
+def clamp(v: float, lo: float = 0.0, hi: float = 1.0) -> float:
+    """把 v 限制在 [lo, hi] 区间内。"""
+    return max(lo, min(hi, v))
+print(clamp(1.5), clamp(-0.3), clamp(0.5))
+print(clamp.__doc__)

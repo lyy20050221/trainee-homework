@@ -1,1 +1,67 @@
-IyDnrKwgMiDlkaggwrcgUHl0aG9uIOWFpemXqAoKIyMg6KaB5Lqk5LuA5LmICgrkuIDkuKrohJrmnKzvvJror7vkuIDkuKogSlNPTiDpgJrorq/lvZXmlofku7bvvIzmjInpg6jpl6jnu5/orqHkurrmlbDlkI7miZPljbDlh7rmnaXjgIIKCiMjIOS6pOS7mOWGheWuuQoKfCDmlofku7YgfCDkvZznlKggfAp8LS0tfC0tLXwKfCBgZGVwdF9jb3VudC5weWAgfCDkuqTku5johJrmnKwgfAp8IGBjb250YWN0cy5qc29uYCB8IOekuuS+i+mAmuiur+W9le+8iDEyIOS6uuOAgTQg5Liq6YOo6ZeoICsgMSDkuKrmnKrloavpg6jpl6jvvInvvIzlj6/nm7TmjqXot5EgfAp8IGBwcmFjdGljZS9gIHwgUHl0aG9uLTEwMC1EYXlzIOesrCAx4oCTMTfjgIEyMeKAkzIyIOWkqeefpeivhueCueWvueW6lOeahOe7g+S5oOS4juWPguiAg+etlOahiCB8CgojIyDmgI7kuYjov5DooYwKCmBgYGJhc2gKcHl0aG9uIGRlcHRfY291bnQucHkgICAgICAgICAgICAgICAgIyDor7vlkIznm67lvZXnmoQgY29udGFjdHMuanNvbgpweXRob24gZGVwdF9jb3VudC5weSDliKvnmoTmlofku7YuanNvbiAgICMg6K+75oyH5a6a5paH5Lu2CmBgYAoKIyMg6L+Q6KGM57uT5p6cCgpgYGAK6YCa6K6v5b2VOiBjb250YWN0cy5qc29uICAgIOaAu+S6uuaVsDogMTIKLS0tLS0tLS0tLS0tLS0tLS0tCuaKgOacr+mDqCAgICAgNCDkuroK5Lq65LqL6YOoICAgICAzIOS6ugrluILlnLrpg6ggICAgIDIg5Lq6Cui0ouWKoemDqCAgICAgMiDkuroK5pyq5aGr6YOo6ZeoICAgIDEg5Lq6Ci0tLS0tLS0tLS0tLS0tLS0tLQrlhbEgNSDkuKrpg6jpl6gKYGBgCgojIyDlrp7njrDor7TmmI4KCuaguOW/g+aYryBgY29sbGVjdGlvbnMuQ291bnRlcmDvvJoKCmBgYHB5dGhvbgpjb3VudGVyID0gQ291bnRlcihkZXB0X29mKHApIGZvciBwIGluIHBlb3BsZSkKYGBgCgotIOmBjeWOhumAmuiur+W9leavj+adoeiusOW9le+8jOWPlumDqOmXqOWtl+auteS4oui/myBDb3VudGVyIOe0r+WKoAotIGBkZXB0X29mKClgIOWFvOWuuSBgZGVwdGAgLyBgZGVwYXJ0bWVudGAgLyBg6YOo6ZeoYCDkuInnp43lrZfmrrXlkI3vvJvpg73msqHmnInlsLHlvZLlhaXjgIzmnKrloavpg6jpl6jjgI3vvIzkv53or4HkurrmlbDkuI3kuKIKLSDmlofku7bpobblsYLml6LmlK/mjIHnm7TmjqXmmK/liJfooaggYFsuLi5dYO+8jOS5n+aUr+aMgeWMheS4gOWxgiBgeyJjb250YWN0cyI6IFsuLi5dfWAKLSDmjInkurrmlbDku47lpJrliLDlsJHmiZPljbDvvIhgbW9zdF9jb21tb24oKWDvvInvvIzmnKvlsL7nu5nlh7rpg6jpl6jmgLvmlbAKCiMjIOmBh+WIsOeahOmXrumimAoKMS4gKipCT00g6Zeu6aKY77yI55yf5a6e6Lip6L+H77yJKirvvJpXaW5kb3dzIOiusOS6i+acrOS/neWtmOeahCBVVEYtOCDmlofku7blvIDlpLTluKYgQk9NIOagh+iusO+8jOeUqCBgdXRmLThgIOivu+S8muebtOaOpeaKpSBgVW5leHBlY3RlZCBVVEYtOCBCT01g44CC5pS55oiQIGB1dGYtOC1zaWdgIOWQjuS4pOenjeaWh+S7tumDveiDveivu+KAlOKAlOi/meaYryBXaW5kb3dzIOS4iuWBmuaWh+S7tuWkhOeQhueahOe7j+WFuOWdke+8jOesrCAyMSDlpKnmlofku7bor7vlhpnmraPlpb3lr7nkuIrjgIIKMi4gKirlnY8gSlNPTiDopoHog73nnIvmh4IqKu+8muino+aekOWksei0peaXtuaKiiBganNvbi5KU09ORGVjb2RlRXJyb3JgIOeahOihjOWPt+WSjOWOn+WboOe/u+ivkeaIkOS4reaWh+aPkOekuu+8jOmAgOWHuueggSAx77yM5pa55L6/5Zyo6ISa5pysL+a1geawtOe6v+mHjOWIpOaWreOAggozLiAqKue8uumDqOmXqOeahOS6uuS4jeiDvea8jyoq77ya55u05o6lIGAuZ2V0KCJkZXB0IilgIOaLv+WIsCBOb25lIOS8muaKiuS6uue7n+iuoeS4ouaIluW9kumUme+8jOaJgOS7pee7n+S4gOiQveWIsOOAjOacquWhq+mDqOmXqOOAjei/meS4gOaho+OAggoKIyMg5pys5ZGo5a2m5Lmg77yIUHl0aG9uLTEwMC1EYXlz77yJ6L+b5bqmCgrnrKwgMeKAkzE3IOWkqeS4juesrCAyMeKAkzIyIOWkqeeahOe7g+S5oOS7o+eggeWcqCBgcHJhY3RpY2UvYCDph4zvvIzmr4/lpKnkuIDkuKrmlofku7bvvIzmlofku7blpLTlhpnmmI7lr7nlupTnn6Xor4bngrnvvIzlj6/pgJDkuKrov5DooYzmoLjlr7novpPlh7rvvJoKCi0g56ysIDHigJMzIOWkqe+8muWPmOmHj+S4juexu+Wei+OAgeWtl+espuS4suOAgeWIhuaUryDihpIgYGRheTAxXzAzLnB5YAotIOesrCA04oCTNSDlpKnvvJrlvqrnjq/jgIHmjqjlr7zlvI8g4oaSIGBkYXkwNF8wNS5weWAKLSDnrKwgNuKAkzgg5aSp77ya5YiX6KGo44CB5YWD57uE44CB5a2X56ym5Liy5pa55rOVIOKGkiBgZGF5MDZfMDgucHlgCi0g56ysIDnigJMxMCDlpKnvvJrpm4blkIjjgIHlrZflhbgg4oaSIGBkYXkwOV8xMC5weWAKLSDnrKwgMTHigJMxNyDlpKnvvJrlh73mlbDvvIjpu5jorqTlj4LmlbDjgIHlj6/lj5jlj4LmlbDjgIHkvZznlKjln5/jgIFsYW1iZGHjgIHpgJLlvZLvvIkg4oaSIGBkYXkxMV8xNy5weWAKLSDnrKwgMjEg5aSp77ya5paH5Lu26K+75YaZ5LiO5byC5bi45aSE55CGIOKGkiBgZGF5MjEucHlgCi0g56ysIDIyIOWkqe+8muWvueixoeW6j+WIl+WMlu+8iEpTT07vvIkg4oaSIGBkYXkyMi5weWAKCuesrCAxOOKAkzIwIOWkqemdouWQkeWvueixoeaMieivvueoi+imgeaxguS4uumAieWtpu+8jOacquWBmuOAggo=
+# 第 2 周 · Python 入门
+
+## 要交什么
+
+一个脚本：读一个 JSON 通讯录文件，按部门统计人数后打印出来。
+
+## 交付内容
+
+| 文件 | 作用 |
+|---|---|
+| `dept_count.py` | 交付脚本 |
+| `contacts.json` | 示例通讯录（12 人、4 个部门 + 1 个未填部门），可直接跑 |
+| `practice/` | Python-100-Days 第 1–17、21–22 天知识点对应的练习与参考答案 |
+
+## 怎么运行
+
+```bash
+python dept_count.py                # 读同目录的 contacts.json
+python dept_count.py 别的文件.json   # 读指定文件
+```
+
+## 运行结果
+
+```
+通讯录: contacts.json    总人数: 12
+------------------
+技术部     4 人
+人事部     3 人
+市场部     2 人
+财务部     2 人
+未填部门    1 人
+------------------
+共 5 个部门
+```
+
+## 实现说明
+
+核心是 `collections.Counter`：
+
+```python
+counter = Counter(dept_of(p) for p in people)
+```
+
+- 遍历通讯录每条记录，取部门字段丢进 Counter 累加
+- `dept_of()` 兼容 `dept` / `department` / `部门` 三种字段名；都没有就归入「未填部门」，保证人数不丢
+- 文件顶层既支持直接是列表 `[...]`，也支持包一层 `{"contacts": [...]}`
+- 按人数从多到少打印（`most_common()`），末尾给出部门总数
+
+## 遇到的问题
+
+1. **BOM 问题（真实踩过）**：Windows 记事本保存的 UTF-8 文件开头带 BOM 标记，用 `utf-8` 读会直接报 `Unexpected UTF-8 BOM`。改成 `utf-8-sig` 后两种文件都能读——这是 Windows 上做文件处理的经典坑，第 21 天文件读写正好对上。
+2. **坏 JSON 要能看懂**：解析失败时把 `json.JSONDecodeError` 的行号和原因翻译成中文提示，退出码 1，方便在脚本/流水线里判断。
+3. **缺部门的人不能漏**：直接 `.get("dept")` 拿到 None 会把人统计丢或归错，所以统一落到「未填部门」这一档。
+
+## 本周学习（Python-100-Days）进度
+
+第 1–17 天与第 21–22 天的练习代码在 `practice/` 里，每天一个文件，文件头写明对应知识点，可逐个运行核对输出：
+
+- 第 1–3 天：变量与类型、字符串、分支 → `day01_03.py`
+- 第 4–5 天：循环、推导式 → `day04_05.py`
+- 第 6–8 天：列表、元组、字符串方法 → `day06_08.py`
+- 第 9–10 天：集合、字典 → `day09_10.py`
+- 第 11–17 天：函数（默认参数、可变参数、作用域、lambda、递归） → `day11_17.py`
+- 第 21 天：文件读写与异常处理 → `day21.py`
+- 第 22 天：对象序列化（JSON） → `day22.py`
+
+第 18–20 天面向对象按课程要求为选学，未做。

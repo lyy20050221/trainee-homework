@@ -1,1 +1,47 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiLnrKwgNC01IOWkqSDCtyDlvqrnjq/nu5PmnoQgLyDmjqjlr7zlvI8iIiIKCiMgLS0tLSBmb3Ig5b6q546v5LiOIHJhbmdlIC0tLS0KZm9yIGkgaW4gcmFuZ2UoMSwgNik6ICAgICAgICAgICMgMS4uNSwg5Y+z56uv5Y+W5LiN5YiwCiAgICBwcmludChpLCBlbmQ9IiAiKQpwcmludCgpCgojIHdoaWxlIOW+queOrzog54yc5pWw5a2X55qE5oCd6LevKOi/memHjOebtOaOpea8lOekuuaUtuaVmykKeCA9IDEwMApzdGVwcyA9IDAKd2hpbGUgeCA+IDE6CiAgICB4IC8vPSAyICAgICAgICAgICAgICAgICAgICAjIOaVtOmZpCwg5q+P5qyh5YeP5Y2KCiAgICBzdGVwcyArPSAxCnByaW50KGYie3N0ZXBzfSDmrKHlh4/ljYrliLAge3h9IikKCiMgYnJlYWsgLyBjb250aW51ZSAvIGVsc2UKZm9yIGkgaW4gcmFuZ2UoMTApOgogICAgaWYgaSA9PSAzOgogICAgICAgIGNvbnRpbnVlICAgICAgICAgICAgICAgIyDot7Pov4cgMwogICAgaWYgaSA9PSA3OgogICAgICAgIGJyZWFrICAgICAgICAgICAgICAgICAgIyDliLAgNyDlsLHlgZwKICAgIHByaW50KGksIGVuZD0iICIpCnByaW50KCkKZm9yIGkgaW4gcmFuZ2UoMyk6CiAgICBwYXNzCmVsc2U6CiAgICBwcmludCgi5b6q546v5q2j5bi457uT5p2fKOayoeiiqyBicmVhaykiKSAgICMgZm9yLWVsc2U6IOayoeiiqyBicmVhayDmiY3otbAKCiMgLS0tLSDmjqjlr7zlvI8gLS0tLQpzcSA9IFtpICogaSBmb3IgaSBpbiByYW5nZSg2KV0KcHJpbnQoc3EpICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAjIFswLCAxLCA0LCA5LCAxNiwgMjVdCmV2ZW5zID0gW2kgZm9yIGkgaW4gcmFuZ2UoMjApIGlmIGkgJSAyID09IDBdCnByaW50KGV2ZW5zKQpwYWlycyA9IFsoYSwgYikgZm9yIGEgaW4gImFiIiBmb3IgYiBpbiAiMTIiXQpwcmludChwYWlycykgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICMg5bWM5aWX5o6o5a+8CmQgPSB7azogayAqIDIgZm9yIGsgaW4gcmFuZ2UoNCl9CnByaW50KGQpICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIyDlrZflhbjmjqjlr7wKcyA9IHtpICUgMyBmb3IgaSBpbiByYW5nZSgxMCl9CnByaW50KHNvcnRlZChzKSkgICAgICAgICAgICAgICAgICAgICAgICAgICAgIyDpm4blkIjmjqjlr7zoh6rliqjljrvph40KCiMgZW51bWVyYXRlIC8gemlwOiDlvqrnjq/nmoTkuKTnp43luLjnlKjlp7/lir8KbmFtZXMgPSBbIueUsiIsICLkuZkiLCAi5LiZIl0KZm9yIGlkeCwgdiBpbiBlbnVtZXJhdGUobmFtZXMsIHN0YXJ0PTEpOgogICAgcHJpbnQoaWR4LCB2KQpmb3IgYSwgYiBpbiB6aXAobmFtZXMsIHJhbmdlKDEsIDQpKToKICAgIHByaW50KGEsIGIpCg==
+#!/usr/bin/env python3
+"""第 4-5 天 · 循环结构 / 推导式"""
+
+# ---- for 循环与 range ----
+for i in range(1, 6):          # 1..5, 右端取不到
+    print(i, end=" ")
+print()
+
+# while 循环: 猜数字的思路(这里直接演示收敛)
+x = 100
+steps = 0
+while x > 1:
+    x //= 2                    # 整除, 每次减半
+    steps += 1
+print(f"{steps} 次减半到 {x}")
+
+# break / continue / else
+for i in range(10):
+    if i == 3:
+        continue               # 跳过 3
+    if i == 7:
+        break                  # 到 7 就停
+    print(i, end=" ")
+print()
+for i in range(3):
+    pass
+else:
+    print("循环正常结束(没被 break)")   # for-else: 没被 break 才走
+
+# ---- 推导式 ----
+sq = [i * i for i in range(6)]
+print(sq)                                   # [0, 1, 4, 9, 16, 25]
+evens = [i for i in range(20) if i % 2 == 0]
+print(evens)
+pairs = [(a, b) for a in "ab" for b in "12"]
+print(pairs)                                # 嵌套推导
+d = {k: k * 2 for k in range(4)}
+print(d)                                    # 字典推导
+s = {i % 3 for i in range(10)}
+print(sorted(s))                            # 集合推导自动去重
+
+# enumerate / zip: 循环的两种常用姿势
+names = ["甲", "乙", "丙"]
+for idx, v in enumerate(names, start=1):
+    print(idx, v)
+for a, b in zip(names, range(1, 4)):
+    print(a, b)
